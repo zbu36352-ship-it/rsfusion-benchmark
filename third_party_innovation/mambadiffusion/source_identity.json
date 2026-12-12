@@ -1,0 +1,11 @@
+{
+  "repo": "WenliangDu/MambaDiffusion",
+  "commit": "fedb019149e95d5103eab6f3e1feec120e2c79f3",
+  "files": {
+    "mmseg/models/backbones/fuse_mamba.py": "314d45629473a176d2b4cf32161f4807dae9ccb6dbc233a713b1f37964a6e3af",
+    "mmseg/models/backbones/csms6s.py": "6c66f8591f772b99348cf00a1a3e083ee9a725b1a9dd1293bc886b2004e0ae96",
+    "configs/ddp_fuse-mamba_4x4_256x256_160k_whu-fianl.py": "12c106f08ae9bd3dbe5674df0e8de4cfb27129e9628c15e973b7f20e5331dc5a",
+    "README.md": "19c0428a3212c29a9cfadba76ca7540bee41e777ea411c057fdc203875bd8dfe",
+    "LICENSE": "98b89585ea28b480797870476cd82584425432d1badbe01ac2b9b9bc9cbc2a9b"
+  }
+}

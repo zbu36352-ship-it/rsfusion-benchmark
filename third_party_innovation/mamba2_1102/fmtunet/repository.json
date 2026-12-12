@@ -1,0 +1,15 @@
+{
+  "repo": "nssnveban/FMTUNet",
+  "commit": "a5c9d7f318c14c070b6ffefd0e924b27ab846dd0",
+  "zip_sha256": "20fa721216c0413d768803328bab70ab2573d0aab6cf92f0c00402de1a9ebf38",
+  "files_downloaded": [
+    "LICENSE",
+    "README.md",
+    "model/configs.py",
+    "model/modeling.py",
+    "model/resnet_skip.py",
+    "requirements.txt",
+    "train.py",
+    "utils.py"
+  ]
+}

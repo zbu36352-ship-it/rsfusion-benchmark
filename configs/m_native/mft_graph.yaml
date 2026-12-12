@@ -1,0 +1,16 @@
+# Native graph structure check only; never a trained accuracy/efficiency result.
+method: mft
+task: patch_classification
+purpose: graph_check
+seed: 2026
+model:
+  num_classes: 7
+  in_channels: [16, 1]
+  image_size: 11
+  initialization: scratch_audit
+  pretrained: none
+input_shapes:
+  - [1, 16, 11, 11]
+  - [1, 1, 11, 11]
+loss:
+  ignore_index: 255

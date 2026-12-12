@@ -1,0 +1,27 @@
+{
+  "method": "mfnet",
+  "purpose": "graph_check",
+  "task": "segmentation",
+  "input_shapes": [
+    [
+      1,
+      3,
+      256,
+      256
+    ],
+    [
+      1,
+      256,
+      256
+    ]
+  ],
+  "model": {
+    "graph_only": true,
+    "task": "segmentation",
+    "native_kwargs": {
+      "num_classes": 7,
+      "decode_channels": 64
+    }
+  },
+  "notes": "Synthetic random structural check only; never use as a benchmark or paper-score result."
+}

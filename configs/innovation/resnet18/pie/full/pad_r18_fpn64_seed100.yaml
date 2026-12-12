@@ -1,0 +1,87 @@
+dataset: PIE-RGB-SAR
+method: pad_r18_fpn64
+classes: 6
+opt_channels: 3
+sar_channels: 1
+init_seed: 100
+seed: 100
+epochs: 100
+workers: 2
+amp: true
+lr: 0.0001
+weight_decay: 0.01
+grad_clip: 1.0
+train_crop: 256
+strict_scene: true
+manifests:
+  train: /root/projects/rsfusion-benchmark/manifests/pie_regions/train.csv
+  val: /root/projects/rsfusion-benchmark/manifests/pie_regions/val.csv
+  test: /root/projects/rsfusion-benchmark/manifests/pie_regions/test.csv
+label_map:
+  0: 0
+  1: 1
+  2: 2
+  3: 3
+  4: 4
+  5: 5
+normalization:
+  opt:
+    scale: 255.0
+    mean:
+    - 0.32203038631951275
+    - 0.35128064704616496
+    - 0.28054579510272487
+    std:
+    - 0.2183783024258463
+    - 0.19328006526508348
+    - 0.18876153595478826
+  sar:
+    scale: 255.0
+    mean:
+    - 0.3977171945832005
+    std:
+    - 0.22232484807131936
+class_names:
+- backbroad
+- city
+- road
+- water
+- forest
+- farmland
+protocol: PIE_FILENAME_REGION_HOLDOUT_V1
+data_fingerprint_manifest: /root/projects/rsfusion-benchmark/reports/pie_preparation/data_fingerprints.json
+data_fingerprint_sha256: d805b28cce38fcbb6a26c15ab7fed2aee3ae6e89805fc3f1c60203a1e84395a0
+persistent_workers: false
+prefetch_factor: 2
+resumable: true
+backbone: resnet18
+purpose: benchmark
+task: segmentation
+label_scope: all_valid_pixels
+backbone_checkpoint:
+  path: /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+  sha256: f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec
+training_group: full
+loss_group: main_ce_plus_fusion_innovation
+microbatch: 2
+accumulation_steps: 8
+effective_batch_size: 16
+recipe_status: PILOT_REQUIRED
+amp_init_scale: 1024.0
+mechanism:
+  image_size: 256
+protocol_version: INNOVATION_R18_FPN64_HOSTWIDTH_CSE_V2
+fusion_interface_widths: [64, 128, 256, 512]
+optimizer: AdamW
+scheduler: poly0.9_per_successful_update
+pretrained_resource_group: ImageNet1K_ResNet18_only_fusion_and_heads_scratch_explicit
+extra_external_encoder: false
+metric_scope: dense_all_valid_pixels
+split_sha256:
+  train: bbb4f4ff0c24088973fbfa3bd6250ccee61fda4212834d68c3e7e181de502d92
+  val: dbc8c2e420dcc6e4242c3d7a8feaeae0073a84f5a15b1752b2a4d9fb5b700b8f
+  test: d2b7c250a8d45519b985fd778f93a38aa0e4e8a411d8c5e7a0ad0af2e0b6761a
+head: fpn64
+adaptation_status: FUSION_GRAPH_WITH_EXPLICIT_RELEASE_AMPLITUDE_OBJECTIVE
+train_tail_policy: drop_last
+fusion_objective_variant: release_stage_sum_internal0.1_meanMSE_not_paper_scaleweighted_Frobenius

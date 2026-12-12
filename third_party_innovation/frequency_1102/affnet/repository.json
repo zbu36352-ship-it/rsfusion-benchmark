@@ -1,0 +1,463 @@
+{
+  "repository": "https://github.com/lanmao-create/AFF-Net",
+  "commit": "049414e7c40c9597e93baa45cc3716b41585a275",
+  "tree": [
+    {
+      "path": "AFF-Net",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c6b997a24ba26331c3d41387af4c0a27441da8cd",
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/trees/c6b997a24ba26331c3d41387af4c0a27441da8cd"
+    },
+    {
+      "path": "AFF-Net/__pycache__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d93e74042a0a430ebe8bdd764a038d3cbccb34e2",
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/trees/d93e74042a0a430ebe8bdd764a038d3cbccb34e2"
+    },
+    {
+      "path": "AFF-Net/__pycache__/config_unetformer.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9576b19ba80b3c30cccd455995adf68a6866f0a",
+      "size": 5830,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/e9576b19ba80b3c30cccd455995adf68a6866f0a"
+    },
+    {
+      "path": "AFF-Net/__pycache__/utils.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5945c9938df6f189c9c359ebea75c4ceea0e22f3",
+      "size": 27359,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/5945c9938df6f189c9c359ebea75c4ceea0e22f3"
+    },
+    {
+      "path": "AFF-Net/__pycache__/utils.cpython-312.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36c13e380ed587e7b9e0cbab83ad6684469afbf5",
+      "size": 41569,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/36c13e380ed587e7b9e0cbab83ad6684469afbf5"
+    },
+    {
+      "path": "AFF-Net/model",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2e6e4026bf1dfe99fb96020a99368d2f2fc9a08c",
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/trees/2e6e4026bf1dfe99fb96020a99368d2f2fc9a08c"
+    },
+    {
+      "path": "AFF-Net/model/ABCNet.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e99a58bde724f2c58b7919782e6e1323375c1233",
+      "size": 12383,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/e99a58bde724f2c58b7919782e6e1323375c1233"
+    },
+    {
+      "path": "AFF-Net/model/AFF-Net.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf0d7c455f5a39cf95b81bf1011c3fa4ffe6c75c",
+      "size": 55996,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/bf0d7c455f5a39cf95b81bf1011c3fa4ffe6c75c"
+    },
+    {
+      "path": "AFF-Net/model/CMTFNet",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2c484c10fe404a42079f65661655c41350a5615a",
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/trees/2c484c10fe404a42079f65661655c41350a5615a"
+    },
+    {
+      "path": "AFF-Net/model/CMTFNet/CMTFNet.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc37bc14dd74a7b1f90f1d61e441c896a6f22907",
+      "size": 14918,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/bc37bc14dd74a7b1f90f1d61e441c896a6f22907"
+    },
+    {
+      "path": "AFF-Net/model/CMTFNet/ResNet.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cac0b68532bb1badd65ff9a314eb267092abc44",
+      "size": 4405,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/2cac0b68532bb1badd65ff9a314eb267092abc44"
+    },
+    {
+      "path": "AFF-Net/model/CMTFNet/__pycache__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e6dc662571627b45365abdd421764dc593df7597",
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/trees/e6dc662571627b45365abdd421764dc593df7597"
+    },
+    {
+      "path": "AFF-Net/model/CMTFNet/__pycache__/CMTFNet.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9db1939fd9fca64b1c555bd82b1bc5f17f959967",
+      "size": 12803,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/9db1939fd9fca64b1c555bd82b1bc5f17f959967"
+    },
+    {
+      "path": "AFF-Net/model/CMTFNet/__pycache__/CMTFNet.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6085bb8b585efea334e025e04c98f8223e832ba4",
+      "size": 12894,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/6085bb8b585efea334e025e04c98f8223e832ba4"
+    },
+    {
+      "path": "AFF-Net/model/CMTFNet/__pycache__/ResNet.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc70afdbaa8490d691bfc0699439c91afb96b73f",
+      "size": 3438,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/fc70afdbaa8490d691bfc0699439c91afb96b73f"
+    },
+    {
+      "path": "AFF-Net/model/CMTFNet/__pycache__/ResNet.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04fea413d260f5dcba0fbc81862dc16a50d981d8",
+      "size": 3929,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/04fea413d260f5dcba0fbc81862dc16a50d981d8"
+    },
+    {
+      "path": "AFF-Net/model/FTUNetFormer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf2a76b155f38291327c5937f419a6d5e9784740",
+      "size": 41153,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/cf2a76b155f38291327c5937f419a6d5e9784740"
+    },
+    {
+      "path": "AFF-Net/model/Modified_FTUNetFormer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3571ec867aa618a5cab0066c7a755dc4393afd2f",
+      "size": 8110,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/3571ec867aa618a5cab0066c7a755dc4393afd2f"
+    },
+    {
+      "path": "AFF-Net/model/UNetFormer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48d80655a035ac1ba57e1425e53f746c77a6f606",
+      "size": 14156,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/48d80655a035ac1ba57e1425e53f746c77a6f606"
+    },
+    {
+      "path": "AFF-Net/model/UNetFormer_backup.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "614f125d4dd0285a88d3c430cb20321599fb8a3f",
+      "size": 14503,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/614f125d4dd0285a88d3c430cb20321599fb8a3f"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "caad80ad0f400897418b247d5cfb09105e473a43",
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/trees/caad80ad0f400897418b247d5cfb09105e473a43"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/ABCNet.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d609f22fe0ce81d8d69310246bb704f9c6f52e03",
+      "size": 10417,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/d609f22fe0ce81d8d69310246bb704f9c6f52e03"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/ABCNet.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b837676a9e8eb3043b03d33e035e654585297bfd",
+      "size": 11311,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/b837676a9e8eb3043b03d33e035e654585297bfd"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/FTUNetFormer.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8892dd3861c1a3f44e47df37b1714b5ee9e2ff8c",
+      "size": 32516,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/8892dd3861c1a3f44e47df37b1714b5ee9e2ff8c"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/FTUNetFormer.cpython-312.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "954f6d621a08af1c9407da284d5a16dd67ffcf7b",
+      "size": 55559,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/954f6d621a08af1c9407da284d5a16dd67ffcf7b"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/FTUNetFormer.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36e5e48cc451d325a6dbc967669556af6363c2c1",
+      "size": 32719,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/36e5e48cc451d325a6dbc967669556af6363c2c1"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/FTUNetFormer_v2.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50a8f1f8766c5ec53f2dc8d8fedf93201ccfed8d",
+      "size": 40817,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/50a8f1f8766c5ec53f2dc8d8fedf93201ccfed8d"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/FTUNetFormer_v2.cpython-312.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d97105bde1acff84e7d0e3822ae9d7b29fa02a5e",
+      "size": 69942,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/d97105bde1acff84e7d0e3822ae9d7b29fa02a5e"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/Modified_FTUNetFormer.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b042adf5ecb1e7caf01f77e22ed2ba699780a18c",
+      "size": 6673,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/b042adf5ecb1e7caf01f77e22ed2ba699780a18c"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/Modified_FTUNetFormer.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10d695ea6e82ae5cfeace2c2432ae5cce978b953",
+      "size": 6633,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/10d695ea6e82ae5cfeace2c2432ae5cce978b953"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/UNetFormer.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a87ae2b08558a2f4703faa1ec8c094377ee05c57",
+      "size": 12444,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/a87ae2b08558a2f4703faa1ec8c094377ee05c57"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/UNetFormer.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9188306fcd113954f03ab24ecc32ed6fdffc1671",
+      "size": 12536,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/9188306fcd113954f03ab24ecc32ed6fdffc1671"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/freq_domain_fusion.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3d3a3cb7be8e3ed10381869d082945b877e5009",
+      "size": 5188,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/b3d3a3cb7be8e3ed10381869d082945b877e5009"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/freq_domain_fusion.cpython-312.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "145a9bfe398d63551fbe91cee987405ba8eaf0b1",
+      "size": 8763,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/145a9bfe398d63551fbe91cee987405ba8eaf0b1"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/freq_domain_fusion.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9980d22da08cec641b27c79a8cd0f25e2009142b",
+      "size": 5200,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/9980d22da08cec641b27c79a8cd0f25e2009142b"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/freq_domain_fusion_v2.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aaf298f9eb03f79677a82104a6b495ff748dd4d8",
+      "size": 8007,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/aaf298f9eb03f79677a82104a6b495ff748dd4d8"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/freq_domain_fusion_v2.cpython-312.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "142f4aa4e97ec1df3bdb44e62bf311c5e8fdcdb1",
+      "size": 13313,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/142f4aa4e97ec1df3bdb44e62bf311c5e8fdcdb1"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/swintransformerv2.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a79efc95df38042148b1456019b11814e57b1c1",
+      "size": 21681,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/7a79efc95df38042148b1456019b11814e57b1c1"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/swintransformerv2.cpython-312.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f08df1985f2c4ececc83568ef796b6c00e032a8e",
+      "size": 37750,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/f08df1985f2c4ececc83568ef796b6c00e032a8e"
+    },
+    {
+      "path": "AFF-Net/model/__pycache__/swintransformerv2.cpython-38.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a24b3a8a7144e5deca1761b3edc0fdd3ee3efa94",
+      "size": 21697,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/a24b3a8a7144e5deca1761b3edc0fdd3ee3efa94"
+    },
+    {
+      "path": "AFF-Net/model/freq_domain_fusion.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa685abc73fd72eb07760c57485f78c49d7f1837",
+      "size": 6030,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/fa685abc73fd72eb07760c57485f78c49d7f1837"
+    },
+    {
+      "path": "AFF-Net/model/freq_domain_fusion_v2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68e7fdc68e107ff8b308922231086fb6c3a1656e",
+      "size": 8969,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/68e7fdc68e107ff8b308922231086fb6c3a1656e"
+    },
+    {
+      "path": "AFF-Net/model/swintransformerv2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4be126b339fd2d43d7ce1f2204f5623095110b50",
+      "size": 27730,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/4be126b339fd2d43d7ce1f2204f5623095110b50"
+    },
+    {
+      "path": "AFF-Net/model/visual.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d14c67a6f77ba617fac33973e607d65913dbc0c",
+      "size": 56176,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/1d14c67a6f77ba617fac33973e607d65913dbc0c"
+    },
+    {
+      "path": "AFF-Net/test_architecture.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "668e43b73788561e06ca8d0dbeb253c36d7a7aec",
+      "size": 3924,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/668e43b73788561e06ca8d0dbeb253c36d7a7aec"
+    },
+    {
+      "path": "AFF-Net/test_dataset_paths.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "471891f394c72ef7fdfa29338496240cddd27a38",
+      "size": 6972,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/471891f394c72ef7fdfa29338496240cddd27a38"
+    },
+    {
+      "path": "AFF-Net/train_unetformer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bbb997e38dc143bdc28324b5fac0029717e7c3e",
+      "size": 18942,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/5bbb997e38dc143bdc28324b5fac0029717e7c3e"
+    },
+    {
+      "path": "AFF-Net/train_v2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "357c07af7d1d8dda13e87201f6fadbcdcaf06632",
+      "size": 12486,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/357c07af7d1d8dda13e87201f6fadbcdcaf06632"
+    },
+    {
+      "path": "AFF-Net/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6f4ef57e579934f48a5a2e9c3bf543369a352f2",
+      "size": 37005,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/c6f4ef57e579934f48a5a2e9c3bf543369a352f2"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39814c9e92343ac2dd58e3d5953c4472e1c3e6c4",
+      "size": 3544,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/39814c9e92343ac2dd58e3d5953c4472e1c3e6c4"
+    },
+    {
+      "path": "Visualization",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bb062396631ad7db8b1b78564794ce40b4bc7a32",
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/trees/bb062396631ad7db8b1b78564794ce40b4bc7a32"
+    },
+    {
+      "path": "Visualization/Baseline.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75ca120e4c5a9d91b9bd89096d39d1f99382672c",
+      "size": 431973,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/75ca120e4c5a9d91b9bd89096d39d1f99382672c"
+    },
+    {
+      "path": "Visualization/FDF.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "995edf5db6c831e7c7fd269455fee50191a1a3a1",
+      "size": 1742068,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/995edf5db6c831e7c7fd269455fee50191a1a3a1"
+    },
+    {
+      "path": "Visualization/SDA.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61f820f112b39606b1f10a3d5f134851cf53204e",
+      "size": 1961343,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/61f820f112b39606b1f10a3d5f134851cf53204e"
+    },
+    {
+      "path": "Visualization/baseline.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e77a4925542ceb8dbfe337d701967d17234c8dd5",
+      "size": 768329,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/e77a4925542ceb8dbfe337d701967d17234c8dd5"
+    },
+    {
+      "path": "Visualization/potsdam_all.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8540590675ab64873956467744efb13ae8e78dc",
+      "size": 1473925,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/e8540590675ab64873956467744efb13ae8e78dc"
+    },
+    {
+      "path": "Visualization/vaihingen_all.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6a9d575bc9c59f670cfaee5b1f37684ced3bc1d",
+      "size": 821196,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/f6a9d575bc9c59f670cfaee5b1f37684ced3bc1d"
+    },
+    {
+      "path": "Visualization/\u878d\u5408\u793a\u610f\u56fe.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "620290a3f61fff18d86a83cb82b47914b72bcb90",
+      "size": 1187183,
+      "url": "https://api.github.com/repos/lanmao-create/AFF-Net/git/blobs/620290a3f61fff18d86a83cb82b47914b72bcb90"
+    }
+  ]
+}

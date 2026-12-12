@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/zifuwan/Sigma",
+  "commit": "98ba3c6938d29169bbd27f91519084bb462561df",
+  "files": {
+    "README.md": "c751667db97c5a0b841eeb25097c3132ced7f6f1bf2dabaf064cc25bd26738df",
+    "LICENSE": "47789faea546712a957e895e02548a3a35c2bcbf332d9a114e85874cb4b5b6e3",
+    "models/builder.py": "2b4d2dfa3ada3a95152a7728277e9da77fffc2f3d46ebb06dd1e1c9ae9929695",
+    "models/net_utils.py": "ada5e36e14d83c35d9230618c4eb84352a76ec2275a086a624b280e7638d8473",
+    "models/encoders/dual_vmamba.py": "2dcda26a436993eefa007827343a556b665e8d1af21360e2746ffa51b3298b05",
+    "models/encoders/vmamba.py": "e91389cd7c6561df00c63d1d9549694ba5dba2ff20d154fcd814fcd36054241e",
+    "models/decoders/MambaDecoder.py": "3c93f97825a5062bedf2217ef5dedb29ffcf76136a97641999fcb863af6cd43c"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "method": "m3amba",
+  "purpose": "graph_check",
+  "task": "masked_pixel_classification",
+  "input_shapes": [
+    [
+      2,
+      144,
+      32,
+      32
+    ],
+    [
+      2,
+      1,
+      32,
+      32
+    ]
+  ],
+  "model": {
+    "graph_only": true,
+    "task": "masked_pixel_classification",
+    "native_kwargs": {
+      "input_shape": [
+        32,
+        32
+      ],
+      "in_chans_hsi": 144,
+      "in_chans_lidar": 1,
+      "num_classes": 15
+    }
+  },
+  "notes": "Synthetic random structural check only; never use as a benchmark or paper-score result."
+}

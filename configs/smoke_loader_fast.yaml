@@ -1,0 +1,25 @@
+dataset: SYNTHETIC_ONLY
+method: concat
+classes: 7
+opt_channels: 3
+sar_channels: 1
+pretrained: false
+init_seed: 2026
+seed: 2026
+fusion_stages:
+- 2
+feedback: false
+epochs: 2
+batch_size: 4
+workers: 2
+amp: true
+lr: 0.0001
+weight_decay: 0.01
+grad_clip: 1.0
+train_crop: 64
+manifests:
+  train: unused_train.csv
+  val: unused_val.csv
+  test: unused_test.csv
+persistent_workers: true
+prefetch_factor: 2

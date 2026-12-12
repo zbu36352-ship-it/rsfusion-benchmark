@@ -1,0 +1,33 @@
+{
+  "method": "mobanet",
+  "purpose": "graph_check",
+  "task": "segmentation",
+  "input_shapes": [
+    [
+      1,
+      3,
+      266,
+      266
+    ],
+    [
+      1,
+      266,
+      266
+    ]
+  ],
+  "model": {
+    "graph_only": true,
+    "task": "segmentation",
+    "native_kwargs": {
+      "num_classes": 7,
+      "decode_channels": 64
+    },
+    "runtime_args": {
+      "encoder": "dinov2_vitl14",
+      "use_cpia": true,
+      "use_dgfm": true,
+      "mcrc": true
+    }
+  },
+  "notes": "Synthetic random structural check only; never use as a benchmark or paper-score result."
+}

@@ -1,0 +1,4 @@
+{
+  "folders": [{"uri": "vscode-remote://wsl+Ubuntu-24.04/root/projects/rsfusion-benchmark"}],
+  "settings": {"python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python"}
+}

@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/open-mmlab/mmsegmentation",
+  "version": "v1.2.2",
+  "base_url": "https://raw.githubusercontent.com/open-mmlab/mmsegmentation/v1.2.2/",
+  "files_sha256": {
+    "decode_head.py": "cd7a2fa6d9963f2dcb51fa5c5f21433d9d7aafa56c39769f4b83ebaa88a5890e",
+    "fcn_head.py": "c6fc931ac546d5d1f19bd2bf84679aa42be3245412b4d4c02e89bf2b16ba473a",
+    "uper_head.py": "b55fc50875cc2047453e1f2bfa2a8e9de00f900a453a6daa1a75fc13e5f17206",
+    "psp_head.py": "c022bde96e7e6d1ff2c33d78ae553887ae0e5a8e95d712f566ede49fbcf61161",
+    "LICENSE": "98b89585ea28b480797870476cd82584425432d1badbe01ac2b9b9bc9cbc2a9b"
+  },
+  "license": "Apache-2.0",
+  "scope": "UPerHead and FCNHead used forward subset; loss/runner supplied by benchmark"
+}

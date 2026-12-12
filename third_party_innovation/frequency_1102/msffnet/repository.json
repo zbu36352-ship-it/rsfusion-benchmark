@@ -1,0 +1,62 @@
+{
+  "repository": "https://github.com/yhhhw/Multimodal-segmentation-network",
+  "commit": "828e102c8648e14700d7ab91405be2c2a976b41d",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ef664c50c5684006c12b65da826186d63cbcdcc",
+      "size": 319,
+      "url": "https://api.github.com/repos/yhhhw/Multimodal-segmentation-network/git/blobs/4ef664c50c5684006c12b65da826186d63cbcdcc"
+    },
+    {
+      "path": "convolution_branch.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55268397880af7d78c92b5699ecda5e5773053fa",
+      "size": 2407,
+      "url": "https://api.github.com/repos/yhhhw/Multimodal-segmentation-network/git/blobs/55268397880af7d78c92b5699ecda5e5773053fa"
+    },
+    {
+      "path": "fpn.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5687531fd55ed65139c18f02c749c01dd2cf843",
+      "size": 1113,
+      "url": "https://api.github.com/repos/yhhhw/Multimodal-segmentation-network/git/blobs/d5687531fd55ed65139c18f02c749c01dd2cf843"
+    },
+    {
+      "path": "fusion.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f72e405866a0ce168fd2526c36cca41769601b74",
+      "size": 1414,
+      "url": "https://api.github.com/repos/yhhhw/Multimodal-segmentation-network/git/blobs/f72e405866a0ce168fd2526c36cca41769601b74"
+    },
+    {
+      "path": "mscam.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae36f664ce170b81f8b4b95bfc37e3d04f68bf2b",
+      "size": 5614,
+      "url": "https://api.github.com/repos/yhhhw/Multimodal-segmentation-network/git/blobs/ae36f664ce170b81f8b4b95bfc37e3d04f68bf2b"
+    },
+    {
+      "path": "msffnet.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4d9162b0915a716c57b59b70cd0c7d9c525852b",
+      "size": 3623,
+      "url": "https://api.github.com/repos/yhhhw/Multimodal-segmentation-network/git/blobs/f4d9162b0915a716c57b59b70cd0c7d9c525852b"
+    },
+    {
+      "path": "wave_branch.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d05839fba9660d6cb3d1a79d29ff83be9b584a18",
+      "size": 5245,
+      "url": "https://api.github.com/repos/yhhhw/Multimodal-segmentation-network/git/blobs/d05839fba9660d6cb3d1a79d29ff83be9b584a18"
+    }
+  ]
+}

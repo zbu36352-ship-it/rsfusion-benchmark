@@ -1,0 +1,13 @@
+# Structural graph check only. Not a training or benchmark recipe.
+method: sa_gate
+purpose: graph_check
+task: segmentation
+seed: 2026
+input_shapes:
+  - [2, 3, 64, 64]
+  - [2, 3, 64, 64]
+model:
+  variant: "native"
+  classes: 6
+  pretrained: false
+  sar_adapter: "none"

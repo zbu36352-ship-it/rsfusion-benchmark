@@ -1,0 +1,52 @@
+{
+  "taffn": {
+    "repository": "https://github.com/Xz-Alan/TAFFN",
+    "commit": "0fbbeebbc14b8a19b0b200b15cebfc8f1602803c",
+    "files": {
+      "global_module/network.py": "e5dfe86a3bef43b5bc3f059118b8ab60fa00eb8d5200372518535593aa635550",
+      "TAFFN/attention.py": "38d8d71e1ca401cfbf59cd0915bc660e9f6b353ed6600ad9c3f4264c98a21a6e",
+      "global_module/activation.py": "b153dc794aa8bfd40ee833aeda3979a07c5b733118955c9ac8d6e179aef2204a",
+      "README.md": "eaf8fe1b4a331c64155234ceedc5efc0c92b4f377b31289ee9274e6f00b6eec2",
+      "LICENSE": "014b9c649d62311f70e33ad2759907fd6e5c56e03a2071907342facb3281d3c4"
+    }
+  },
+  "mrfs": {
+    "repository": "https://github.com/HaoZhang1018/MRFS",
+    "commit": "aef3141a44b940edb147b5ee55a6749bc1fb0e53",
+    "files": {
+      "MFNet/models/modules.py": "c7731adbcf8ca9f4d1c9aa8d4df78f71786f9c2b33a3780a343775fcc6fb5bce",
+      "MFNet/models/encoder_agg.py": "700f8a8af1b8fc7e518745602f285ce2808c74e5f1c578e553f0213f7b3299ce",
+      "MFNet/models/Fusion_head.py": "c54c46cdf8e862e28c64e431b8a60b5898460e1ee7522db0a242a04537e7a406",
+      "MFNet/utils/loss_utils.py": "36e11c4fe95765b6cd4032e1024b991797314b0012961e758912f07036d82bb7",
+      "README.md": "7bf030a45fd389ad089387a8f706735937d225fda4e1f4dd9ebe89c10313317a",
+      "LICENSE": "963f2008c1cce1a251181d493118f2426c0262e50b4fc80f21d2a637789948ee",
+      "MFNet/dataloader/dataloader.py": "e1610c6b85471362017a23d3866e8532a11acc1d09a1ac11f87de1853b50c52b"
+    }
+  },
+  "miefnet": {
+    "repository": "https://github.com/JunyuFan/MIEFNet",
+    "commit": "b4c127d6241ad6564a8e188d173ad0df32176cbd",
+    "files": {
+      "model/models/MIEFNet.py": "681bd2874b8f0ce3abfab2782190e96e851a4bdcd291f533d649bd343e2f8b2e",
+      "model/models/ffm.py": "ada5e36e14d83c35d9230618c4eb84352a76ec2275a086a624b280e7638d8473",
+      "model/models/vig.py": "dc2e82aa77341c1775e026fd90cfd30e335fdd0a626f232fe39285e3c22b7fb7",
+      "README.md": "e2297b4dd25e294c7ddf47ce2c913a62078ec37ccbefe79e186df65daffbfeef",
+      "model/models/gcn_lib/pos_embed.py": "8b22fa7d2971fe8401e7791f18f7ed6b070a7f7732fe92877f6f620accaa5b54",
+      "model/models/gcn_lib/torch_vertex.py": "821a6057221ee96df426220dabaf92e3ff8a0f66dc35669d533eef4d26c4ee5c",
+      "model/models/gcn_lib/__init__.py": "1ba4f5cde0abafd34a33b5f9cd1820a2a1de333a016275c41673bb743f53c898",
+      "model/models/gcn_lib/torch_nn.py": "eefb7bc6c73b1b34213e9ba08cfb20f7a4e4fdb6cbadcfe0e79bbb741a6c8d09",
+      "model/models/gcn_lib/torch_edge.py": "7e925017093cfe8940cc42c2d9071c8a4d5b3eae909d3aad9bbc5b6942bb5d0c"
+    }
+  },
+  "cfformer": {
+    "repository": "https://github.com/masurq/CFFormer",
+    "commit": "eee03787af4138607181e1f56cb98f07a6858b85",
+    "files": {
+      "models/new_model/modules.py": "43f1f3a3f5cfafb15f8bb175693ec4711159c683bd75fc86a6bc980715220cb1",
+      "models/new_model/encoders/CNN/dual_resnet.py": "58c4dd43c7b95ac49ea4a02536081694ba44caac8786edb8899d1cc29854627c",
+      "models/new_model/encoders/Transformer/dual_segformer.py": "5368731a5937a788d87bd4d0f5c642396e2b180bd9e8583d0daad2e15f3fd8ca",
+      "models/new_model/net_utils.py": "0b9c099254c82dfc4a988ad536935e3143867741c352fc9abacaaa918b873588",
+      "README.md": "72fdbcca1334e50cb054bad2cbd6a06d21d354fcfb9106daf033dbbd9fa6f08c"
+    }
+  }
+}

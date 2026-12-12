@@ -1,0 +1,76 @@
+{
+  "ssrs": {
+    "repository": "https://github.com/sstary/SSRS",
+    "commit": "6aabefdd4123842afc822463e0b8be3965e39b6c",
+    "files": {
+      "CMFNet/Utils/CMFNet.py": {
+        "sha256": "214e37ded7404cfff1649f93d6b8e1c781d134279ba88c5dc3658a55f4df7b06",
+        "url": "https://raw.githubusercontent.com/sstary/SSRS/6aabefdd4123842afc822463e0b8be3965e39b6c/CMFNet/Utils/CMFNet.py"
+      },
+      "CMFNet/Config.py": {
+        "sha256": "ac8d3d55180e208ec53a29ae9013374bf137e7110c293cb4f1dac6cb406b39c5",
+        "url": "https://raw.githubusercontent.com/sstary/SSRS/6aabefdd4123842afc822463e0b8be3965e39b6c/CMFNet/Config.py"
+      },
+      "CMFNet/trainAndtest.py": {
+        "sha256": "ee0d0dfb344be9610d4413ef6c68546b8079756c91535f95f9d6ddf17aef18db",
+        "url": "https://raw.githubusercontent.com/sstary/SSRS/6aabefdd4123842afc822463e0b8be3965e39b6c/CMFNet/trainAndtest.py"
+      },
+      "FTransUNet/model/vitcross_seg_modeling.py": {
+        "sha256": "111124d43fac18c22d3d233c714cc7e8c37e1e2a53ebede84c21733f253f72b1",
+        "url": "https://raw.githubusercontent.com/sstary/SSRS/6aabefdd4123842afc822463e0b8be3965e39b6c/FTransUNet/model/vitcross_seg_modeling.py"
+      },
+      "FTransUNet/model/vit_seg_configs.py": {
+        "sha256": "303cf79b93631b144d4f4d4258ab7e2b780ca52376da3d21dbf75cb03b44dbd4",
+        "url": "https://raw.githubusercontent.com/sstary/SSRS/6aabefdd4123842afc822463e0b8be3965e39b6c/FTransUNet/model/vit_seg_configs.py"
+      },
+      "FTransUNet/model/vit_seg_modeling_resnet_skip.py": {
+        "sha256": "105d2ae30bd06a331f1ef7922223efab0636a68ddacdc8b958c163824c441008",
+        "url": "https://raw.githubusercontent.com/sstary/SSRS/6aabefdd4123842afc822463e0b8be3965e39b6c/FTransUNet/model/vit_seg_modeling_resnet_skip.py"
+      },
+      "FTransUNet/train.py": {
+        "sha256": "dad9ecc7a808deac39bc8980d2f20c1f652ade2f0a30bac39052e49575dc732c",
+        "url": "https://raw.githubusercontent.com/sstary/SSRS/6aabefdd4123842afc822463e0b8be3965e39b6c/FTransUNet/train.py"
+      }
+    }
+  },
+  "phfnet": {
+    "repository": "https://github.com/ShirlySmile/PHFNet",
+    "commit": "31807199a01af531c4f84ffcbdc101082a09a0fa",
+    "files": {
+      "models/PHFNet.py": {
+        "sha256": "80dcb0fc11fc1aaf06695c6615fd258da8d8208c3b8a4fa1dc60608b13e64999",
+        "url": "https://raw.githubusercontent.com/ShirlySmile/PHFNet/31807199a01af531c4f84ffcbdc101082a09a0fa/models/PHFNet.py"
+      },
+      "models/module/ConvGRU.py": {
+        "sha256": "4678547f7e1f8ab5545a11a2b2d0c22c6c2378f250a77906180a231ca3e172f7",
+        "url": "https://raw.githubusercontent.com/ShirlySmile/PHFNet/31807199a01af531c4f84ffcbdc101082a09a0fa/models/module/ConvGRU.py"
+      },
+      "models/module/function.py": {
+        "sha256": "74d53a322ea2f7552bab9e775f7a225598bf14292936e3224ecd09be05f626d0",
+        "url": "https://raw.githubusercontent.com/ShirlySmile/PHFNet/31807199a01af531c4f84ffcbdc101082a09a0fa/models/module/function.py"
+      },
+      "main-mask-MUUFL-two.py": {
+        "sha256": "a1be17e3ade97113b7275b2a0f5afa7d281501f01248a21c2a4c02b20cdfcac9",
+        "url": "https://raw.githubusercontent.com/ShirlySmile/PHFNet/31807199a01af531c4f84ffcbdc101082a09a0fa/main-mask-MUUFL-two.py"
+      },
+      "README.md": {
+        "sha256": "ec22df9bdd6c1383e810730d8bf2e2fd3ebe77c2e0ca955c54e63ef5b78d2f1d",
+        "url": "https://raw.githubusercontent.com/ShirlySmile/PHFNet/31807199a01af531c4f84ffcbdc101082a09a0fa/README.md"
+      }
+    }
+  },
+  "mft": {
+    "repository": "https://github.com/AnkurDeria/MFT",
+    "commit": "de214e512ff1a8f6aefdf27fc2cb60c75e0f559a",
+    "files": {
+      "Model/MFT.ipynb": {
+        "sha256": "3c58c429ba471ed6e69883bbca1171d1b7ddd70864fda9f2f6e0ec70e50615ea",
+        "url": "https://raw.githubusercontent.com/AnkurDeria/MFT/de214e512ff1a8f6aefdf27fc2cb60c75e0f559a/Model/MFT.ipynb"
+      },
+      "README.md": {
+        "sha256": "41cbbc1328258b2e2b3dca210a17f04b5fbf81f29468380ec6a0275bf487d1b9",
+        "url": "https://raw.githubusercontent.com/AnkurDeria/MFT/de214e512ff1a8f6aefdf27fc2cb60c75e0f559a/README.md"
+      }
+    }
+  }
+}

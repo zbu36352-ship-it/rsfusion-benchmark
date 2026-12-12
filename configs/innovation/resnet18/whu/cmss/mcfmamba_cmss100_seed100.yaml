@@ -1,0 +1,8 @@
+format: CMSS_R18_FUSION_PRETRAIN_V1
+base_config: ../full/mcfmamba_r18_fpn64_seed100.yaml
+pretrain_epochs: 100
+mask_ratio: 0.5
+mask_patch_size: 32
+model_patch_size: 4
+policy: separate extra-budget pretraining; train split only; original300epochs adapted
+  to100; subsequent CE100 requires pilot and explicit checkpoint

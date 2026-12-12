@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-20",
+  "sources": [
+    {
+      "name": "EFN",
+      "repo": "https://github.com/gaopiaoliang/Evidential",
+      "commit": "75767a6d1bc3699acf8cbba49c7ba31c43753680",
+      "license": "MIT",
+      "doi": "10.3390/rs15061546",
+      "files_sha256": {
+        "efn/evidential_fusion.py": "4eaa54557a0aff30a10f57c592d57d4894ea2d93fc75af6b3a5481301847df8c",
+        "efn/train.py": "a2ebf743ef76b8068ae35a843fa47df4d5d4c1c6768d0278db885985de85c85a",
+        "efn/dataset.py": "a491ef369501ca11433c12bf83d102fd806032e85a43781ca8c617ae78912698",
+        "efn/README.md": "e71ef21e5abbb1ffada66e7b13f2f99df3fc6a3bf32a88b8fb0af7b940217ef9",
+        "efn/LICENSE": "daaa2c7f7706929889c97103f1e94ef3c6a73cca5ebe85d38b29b6e07000c5c0"
+      },
+      "raw_urls": {
+        "efn/evidential_fusion.py": "https://raw.githubusercontent.com/gaopiaoliang/Evidential/75767a6d1bc3699acf8cbba49c7ba31c43753680/evidential_fusion.py",
+        "efn/train.py": "https://raw.githubusercontent.com/gaopiaoliang/Evidential/75767a6d1bc3699acf8cbba49c7ba31c43753680/train.py",
+        "efn/dataset.py": "https://raw.githubusercontent.com/gaopiaoliang/Evidential/75767a6d1bc3699acf8cbba49c7ba31c43753680/dataset.py",
+        "efn/README.md": "https://raw.githubusercontent.com/gaopiaoliang/Evidential/75767a6d1bc3699acf8cbba49c7ba31c43753680/README.md",
+        "efn/LICENSE": "https://raw.githubusercontent.com/gaopiaoliang/Evidential/75767a6d1bc3699acf8cbba49c7ba31c43753680/LICENSE"
+      }
+    },
+    {
+      "name": "DF-FCN",
+      "repo": "https://github.com/Ayana-Inria/BAS_UAV_satellite_fusion",
+      "commit": "80d251fc6d8d2b265f0dab00df5671d1214f134c",
+      "license": "GPL-3.0-only (author README)",
+      "doi": "10.1109/TGRS.2026.3676291",
+      "files_sha256": {
+        "df_fcn/src/fusion_method1.py": "bf9ae590a8703a51ee9aaab96d216b3c38061335ec67f176670f22090e693b23",
+        "df_fcn/src/utils.py": "e3b09362bd05692c644bf5451d5599e9c87dd8e2da66caadbea03a97104c55da",
+        "df_fcn/src/config.py": "ac1efc09dcc6fe8b704797518fa1be40c818865bb36e7ce7681ef78e6f21bacd",
+        "df_fcn/scripts/run_method1.py": "54c907f106f61dbc47a15f099425be2b1fef7be5ce96b6395394ed428a338ebd",
+        "df_fcn/README.md": "dc7a818ff3bb3b34cf7392d36615ce1792434ba118cf9e1541877a9489498af7",
+        "df_fcn/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      },
+      "raw_urls": {
+        "df_fcn/src/fusion_method1.py": "https://raw.githubusercontent.com/Ayana-Inria/BAS_UAV_satellite_fusion/80d251fc6d8d2b265f0dab00df5671d1214f134c/src/fusion_method1.py",
+        "df_fcn/src/utils.py": "https://raw.githubusercontent.com/Ayana-Inria/BAS_UAV_satellite_fusion/80d251fc6d8d2b265f0dab00df5671d1214f134c/src/utils.py",
+        "df_fcn/src/config.py": "https://raw.githubusercontent.com/Ayana-Inria/BAS_UAV_satellite_fusion/80d251fc6d8d2b265f0dab00df5671d1214f134c/src/config.py",
+        "df_fcn/scripts/run_method1.py": "https://raw.githubusercontent.com/Ayana-Inria/BAS_UAV_satellite_fusion/80d251fc6d8d2b265f0dab00df5671d1214f134c/scripts/run_method1.py",
+        "df_fcn/README.md": "https://raw.githubusercontent.com/Ayana-Inria/BAS_UAV_satellite_fusion/80d251fc6d8d2b265f0dab00df5671d1214f134c/README.md",
+        "df_fcn/LICENSE": "https://raw.githubusercontent.com/Ayana-Inria/BAS_UAV_satellite_fusion/80d251fc6d8d2b265f0dab00df5671d1214f134c/LICENSE"
+      }
+    }
+  ],
+  "policy": "Author bytes preserved, no upstream code patched"
+}

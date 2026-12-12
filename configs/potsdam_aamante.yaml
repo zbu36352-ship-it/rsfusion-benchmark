@@ -1,0 +1,74 @@
+dataset: POTSDAM_AAMANTE_RGB_NDSM
+method: concat
+classes: 6
+opt_channels: 3
+sar_channels: 1
+pretrained: true
+init_seed: 2026
+seed: 2026
+fusion_stages:
+- 2
+feedback: false
+epochs: 100
+batch_size: 16
+workers: 2
+amp: true
+lr: 0.0001
+weight_decay: 0.01
+grad_clip: 1.0
+freeze_encoder_bn: false
+train_crop: 256
+strict_scene: true
+manifests:
+  train: /root/projects/rsfusion-benchmark/manifests/potsdam_aamante/train.csv
+  val: /root/projects/rsfusion-benchmark/manifests/potsdam_aamante/val.csv
+  test: /root/projects/rsfusion-benchmark/manifests/potsdam_aamante/test.csv
+label_map:
+  0: 0
+  1: 1
+  2: 2
+  3: 3
+  4: 4
+  5: 5
+  255: 255
+normalization:
+  opt:
+    scale: 255.0
+    mean:
+    - 0.3600049708291396
+    - 0.33353954035673444
+    - 0.33667565271196664
+    std:
+    - 0.13746690029847924
+    - 0.14277957690151336
+    - 0.14071294311696114
+  sar:
+    scale: 255.0
+    mean:
+    - 0.1838982778523105
+    std:
+    - 0.2183042192265144
+class_names:
+- impervious_surface
+- building
+- low_vegetation
+- tree
+- car
+- clutter_background
+protocol: POTSDAM_AAMANTE_SCENE_HOLDOUT_V1
+data_fingerprint_manifest: /root/projects/rsfusion-benchmark/reports/potsdam_preparation/data_fingerprints.json
+data_fingerprint_sha256: 0a61d3bd08d02d581b4239e3321a032eef1ff4bfaff1bfca521fcca24e54a13c
+persistent_workers: false
+prefetch_factor: 2
+amp_init_scale: 1024.0
+tuning_status: WHU_RECIPE_TRANSFER_POTSDAM_PILOT_NOT_RUN
+resumable: true
+split_sha256:
+  train: b84329e33e8c6c2b6265ddb162f38eb2976dc1a640d32fd5688d006f838ec9d5
+  val: f9f2870a2d15ef0315974269eab2d6e05cdb980e197def316ff3cb4aa5c25a41
+  test: e50ca6835d6dae1d02ace56e597766325aa6fb90cb58674d03c8484a82e9e704
+dataset_repository: aamante/potsdam
+dataset_revision: 8fb691e1390c6df407b2e5e5db0351cfb6b808f6
+auxiliary_modality: LAStools_nDSM_8bit_decimeters_clipped25.5m_JPEG_product
+metric_scope: six_classes_all_nonignored_pixels
+preparation_report: /root/projects/rsfusion-benchmark/reports/potsdam_preparation/READY.json

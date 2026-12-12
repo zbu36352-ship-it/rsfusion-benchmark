@@ -1,0 +1,17 @@
+{
+  "repo": "W-qp/MultiSenseSeg",
+  "commit": "00bbafb446f10213554810b38083a925ceea44d8",
+  "files_sha256": {
+    "README.md": "628d1eef4e68e55cd5b5f63885b28b1b2d50a9293cc105e4d8c45cb91795a0d4",
+    "model/build_model/Build_MultiSenseSeg.py": "1cded0b27cf1bdea1c6ae2af120ced2161b5a856a1f56cc833600bac8c2b0a58",
+    "model/decode_gate/Build_decode_gate.py": "cac0b6e1b113f9ff18b9aa22dfb9fb05d169b9826e04a17819dc57ce8f6fefb4",
+    "model/decode_gate/decode_gate_layers.py": "8929dd5601ec37af6300ea3c1d62a13b81a825dc5617642bd4ad75e09ffff9ba",
+    "model/multimodal_fuse/Build_multimodal_fuse_head.py": "8997e8f0333d3196bf3b14f4a356f0e92e3aeb50c593ca0188c1d24f3687ec49",
+    "model/multimodal_fuse/Head_layers.py": "e8957672853b580d7dfa82443b20cea279c1ba4c62c1bc448dc4f4d9ffd265ff",
+    "model/neck/Build_neck.py": "5e78b0a22ad0dc188550fcb857754b4f64e1d4768f09d5f43207af14a40a1885",
+    "model/neck/Neck_layers.py": "e3fa8714628491220818c5b091875ecae7ff687d88dc47ac29f3f48f732aa013",
+    "model/pipeline/Build_pipeline.py": "de70b9562888ca454e7c39a89f6a9b1bb0cc900a4c2ce03df3d782c510d97d57",
+    "model/pipeline/Pipeline_layers.py": "6b6ccf40245895e73091beba73cc9dfe8d7ce9657df08f24357e513ad1897b46",
+    "train.py": "92980529e3b7fbfab4787879e84f21e65c455d13def33197ffd993c8c982dffa"
+  }
+}

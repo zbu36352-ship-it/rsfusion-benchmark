@@ -1,0 +1,36 @@
+{
+  "repository": "TUI-NICR/ESANet",
+  "commit": "820c5bb633e49e69dcd075d4330165bb540a0cc9",
+  "files": {
+    "model.py": {
+      "path": "src/models/model.py",
+      "url": "https://raw.githubusercontent.com/TUI-NICR/ESANet/820c5bb633e49e69dcd075d4330165bb540a0cc9/src/models/model.py",
+      "sha256": "9bd91f2b2a2e3332cca95be14f5aa8b4f15965198801bc5b960724151dd49b02"
+    },
+    "model_utils.py": {
+      "path": "src/models/model_utils.py",
+      "url": "https://raw.githubusercontent.com/TUI-NICR/ESANet/820c5bb633e49e69dcd075d4330165bb540a0cc9/src/models/model_utils.py",
+      "sha256": "a700453a14269e7f3074a2ddc2b299866db48cd473cf7e627807e1848252e20f"
+    },
+    "rgb_depth_fusion.py": {
+      "path": "src/models/rgb_depth_fusion.py",
+      "url": "https://raw.githubusercontent.com/TUI-NICR/ESANet/820c5bb633e49e69dcd075d4330165bb540a0cc9/src/models/rgb_depth_fusion.py",
+      "sha256": "9b6907352dd664ff3be76549f2e81a57bfaad227c2a224315fc87cff4ceebb2b"
+    },
+    "context_modules.py": {
+      "path": "src/models/context_modules.py",
+      "url": "https://raw.githubusercontent.com/TUI-NICR/ESANet/820c5bb633e49e69dcd075d4330165bb540a0cc9/src/models/context_modules.py",
+      "sha256": "60ca7d4e22c0b97ab3374b175cb5c992d690c3775f202aab5bd1375ede0d1fe3"
+    },
+    "resnet.py": {
+      "path": "src/models/resnet.py",
+      "url": "https://raw.githubusercontent.com/TUI-NICR/ESANet/820c5bb633e49e69dcd075d4330165bb540a0cc9/src/models/resnet.py",
+      "sha256": "9620caa11ca331e4bb45b0a196c80be763532b199e587be279cc34b3eb88521a"
+    },
+    "LICENSE": {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/TUI-NICR/ESANet/820c5bb633e49e69dcd075d4330165bb540a0cc9/LICENSE",
+      "sha256": "58ef82d1e31d6c293bc0cffbf36aeabab6c5a762ff35ec7594821ae564078aa9"
+    }
+  }
+}

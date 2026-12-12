@@ -1,0 +1,53 @@
+{
+  "refnet": {
+    "repo": "https://github.com/TINYWAI/REF_Net",
+    "commit": "960b882494bd1bf8b53d0770b9dc537ad38053ad",
+    "status": "author_release",
+    "files": {
+      "README.md": "35f47dea7ae6f71f6b03766c3f25d4054347e283f8ff0420cc78a19b8209adfd",
+      "core/models/hetero_cnn_mamba.py": "60e0a0c0493a0ee3ea25a683f06288e36e44fc36ffb9f4c1f0635775d987df77",
+      "core/models/vmamba/vmamba.py": "d5efc0bab889e521c35fc49f81883864dcf45614826ad6b5d117e15f70455f0b",
+      "core/models/vmamba/csm_triton.py": "fb90b6599563ffe56cbf3c9f48c69e4983f1ef36e6c44d6a68a9885e2c7b9ed3",
+      "core/models/vmamba/config.py": "61feb974eff13c96592f00c1f31881d8756b15f56c4fe3c3d81cce3fbacded98",
+      "core/lossfunc/aux_loss.py": "7b3c68fe076d85dd658a07274573c098cb120d0918c6bd841d0a36f56a6b337c",
+      "core/lossfunc/base.py": "fe5531674d675790702e2996ed032d2db0dda8046e865e8f3ddc8c5bc101d8c5",
+      "cfgs/dfc20/dfc20_bs8_linknet_vssm_mtdecoder_dif_smooth_dsm_w0.005_res50.yaml": "c838e79ace3815291fff1e146e39a713956a9aaf12630bf17604fbc0c951b8f8",
+      "smp/base/modules.py": "4f2df4a2467945a43aabbda593ca7f034d30aaf5146155bd98e4fe94c7365a95"
+    }
+  },
+  "whfnet": {
+    "repo": "https://github.com/XD-MG/WHFNet",
+    "commit": "eff95556b727627015d46b2d3676bdd4bdf9fee8",
+    "status": "author_release",
+    "files": {
+      "README.md": "aa77f52824b989a4ba3567f368eee7b447510917025e88326609f324eb5f88d8",
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "mmseg/models/backbones/whfnet.py": "eb55d756566c92e59b8299ee6283989067633ca1fa2cc41ee0c0452133cdc4d9",
+      "mmseg/models/utils/wave_utils.py": "a9757a2ad63ba1275154716395fcd8386979ee3657a547517de292f4e57e8f29",
+      "mmseg/models/segmentors/rgbx_segmentor.py": "bc1f54f28fec3bfea9b003c04b0bac336d0e162608e2afa30b444d7b374a684d",
+      "configs/whfnet/whfnet_swin_convnextv2-tiny_2xb4-80k_whu-opt-sar-512x512.py": "b78373d9b190882392582ad82a241e2c2c63112d9beb36ef7ff950bcad696cc2"
+    }
+  },
+  "mcanet": {
+    "repo": "https://github.com/Ray010221/MCANet",
+    "commit": "e7ab09a8eae2854fe7d83188ac33ffa33309ace7",
+    "status": "unofficial",
+    "files": {
+      "README.md": "c4dd4a584c59b77b05c35bb9fdedffa799d752e8ae6e67fb04debb0abae13506",
+      "model/MACAM.py": "bfae84dbf53bc7efb7cd40ab5b3da9abc78ade2df3dac0db6f5e5756c12a5183",
+      "model/MCANet.py": "809782e9d3ac1304e6454bcd8d78ceea65d9187edc0e57923e1fd66986270aa5",
+      "model/CBAM.py": "96f1e26337b19b2f7aca08735b18ca30087e227de7d409c0b8229d7ca7693748",
+      "model/ASPP.py": "7ede61185dbce28339a4b9629692df9b9f0d10f042dbe31215dd10892efec897"
+    }
+  },
+  "solc": {
+    "repo": "https://github.com/yisun98/SOLC",
+    "commit": "60847a376506248ef17eb538e91c3253cc80b791",
+    "status": "unofficial_MCANet_reference",
+    "files": {
+      "README.md": "40a68439556e3b87b7f5a8c791bd248a26198a8fff13dd0961496b887cf64af8",
+      "models/MCANet/mcam.py": "56ee6ffc19c805918b732cb6007f3129d05750601e80aa11a123717789680ef7",
+      "models/MCANet/mcanet.py": "23d606e109c49d136afb7610f94c717caf58d1e029b5a0d2684bd74c783de8da"
+    }
+  }
+}

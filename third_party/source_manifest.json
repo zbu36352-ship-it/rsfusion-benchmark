@@ -1,0 +1,87 @@
+{
+  "aff": {
+    "repo": "YimianDai/open-aff",
+    "commit": "0bcfd8a1b010a66075db6232b1141b35f0f07532",
+    "path": "aff_pytorch/aff_net/fusion.py",
+    "url": "https://raw.githubusercontent.com/YimianDai/open-aff/0bcfd8a1b010a66075db6232b1141b35f0f07532/aff_pytorch/aff_net/fusion.py",
+    "observed_head_commit_not_verified_against_snapshot": null,
+    "snapshot_status": "COMMIT_AND_SHA256_BYTE_VERIFIED",
+    "sha256": "8e7a548202cdae49731775b90f15818130685df3031507e3a6a5f57cc894a829",
+    "license": "NOT_FOUND_OR_UNVERIFIED"
+  },
+  "cmx": {
+    "repo": "huaaaliu/RGBX_Semantic_Segmentation",
+    "commit": "e251d860aebc2f583a6c4919877e6bebe7f1aff3",
+    "path": "models/net_utils.py",
+    "url": "https://raw.githubusercontent.com/huaaaliu/RGBX_Semantic_Segmentation/e251d860aebc2f583a6c4919877e6bebe7f1aff3/models/net_utils.py",
+    "observed_head_commit_not_verified_against_snapshot": null,
+    "snapshot_status": "COMMIT_AND_SHA256_BYTE_VERIFIED",
+    "sha256": "ada5e36e14d83c35d9230618c4eb84352a76ec2275a086a624b280e7638d8473",
+    "license": "NOT_FOUND_OR_UNVERIFIED"
+  },
+  "asanet_layers": {
+    "repo": "whu-pzhang/ASANet",
+    "commit": "58f64c36d5383d1f2ca02b9419e3b080ea21e3f9",
+    "path": "src/layers.py",
+    "url": "https://raw.githubusercontent.com/whu-pzhang/ASANet/58f64c36d5383d1f2ca02b9419e3b080ea21e3f9/src/layers.py",
+    "observed_head_commit_not_verified_against_snapshot": null,
+    "snapshot_status": "COMMIT_AND_SHA256_BYTE_VERIFIED",
+    "sha256": "2d468a1f993b5b6e54dd43b8ef5d0db6f9265d34588295506df506d541587f73",
+    "license": "NOT_FOUND_OR_UNVERIFIED"
+  },
+  "pad": {
+    "repo": "RanFeng2/PAD",
+    "commit": "5766e84a2b2bdb554b570d170128190fea9247c1",
+    "path": "src/PAD_module.py",
+    "url": "https://raw.githubusercontent.com/RanFeng2/PAD/5766e84a2b2bdb554b570d170128190fea9247c1/src/PAD_module.py",
+    "observed_head_commit_not_verified_against_snapshot": null,
+    "snapshot_status": "COMMIT_AND_SHA256_BYTE_VERIFIED",
+    "sha256": "a32c8ca7739597e1b05cb5e49a77220fae158a871f2eba682757dd1f54457ec7",
+    "license": "NOT_FOUND_OR_UNVERIFIED"
+  },
+  "esanet_fusion": {
+    "repo": "TUI-NICR/ESANet",
+    "commit": "820c5bb633e49e69dcd075d4330165bb540a0cc9",
+    "path": "src/models/rgb_depth_fusion.py",
+    "url": "https://raw.githubusercontent.com/TUI-NICR/ESANet/820c5bb633e49e69dcd075d4330165bb540a0cc9/src/models/rgb_depth_fusion.py",
+    "sha256": "9b6907352dd664ff3be76549f2e81a57bfaad227c2a224315fc87cff4ceebb2b",
+    "snapshot_status": "COMMIT_AND_SHA256_BYTE_VERIFIED",
+    "license": "SEE_UPSTREAM_REPOSITORY"
+  },
+  "esanet_utils": {
+    "repo": "TUI-NICR/ESANet",
+    "commit": "820c5bb633e49e69dcd075d4330165bb540a0cc9",
+    "path": "src/models/model_utils.py",
+    "url": "https://raw.githubusercontent.com/TUI-NICR/ESANet/820c5bb633e49e69dcd075d4330165bb540a0cc9/src/models/model_utils.py",
+    "sha256": "a700453a14269e7f3074a2ddc2b299866db48cd473cf7e627807e1848252e20f",
+    "snapshot_status": "COMMIT_AND_SHA256_BYTE_VERIFIED",
+    "license": "SEE_UPSTREAM_REPOSITORY"
+  },
+  "phfnet": {
+    "repo": "ShirlySmile/PHFNet",
+    "commit": "31807199a01af531c4f84ffcbdc101082a09a0fa",
+    "path": "models/PHFNet.py",
+    "url": "https://raw.githubusercontent.com/ShirlySmile/PHFNet/31807199a01af531c4f84ffcbdc101082a09a0fa/models/PHFNet.py",
+    "sha256": "80dcb0fc11fc1aaf06695c6615fd258da8d8208c3b8a4fa1dc60608b13e64999",
+    "snapshot_status": "COMMIT_AND_SHA256_BYTE_VERIFIED",
+    "license": "SEE_UPSTREAM_REPOSITORY"
+  },
+  "sagate": {
+    "repo": "charlesCXK/RGBD_Semantic_Segmentation_PyTorch",
+    "commit": "32b3f86822d278103a13ea6f93f9668d3b631398",
+    "path": "model/SA-Gate.nyu/net_util.py",
+    "url": "https://raw.githubusercontent.com/charlesCXK/RGBD_Semantic_Segmentation_PyTorch/32b3f86822d278103a13ea6f93f9668d3b631398/model/SA-Gate.nyu/net_util.py",
+    "sha256": "57ce6e8853fb61754a8a31001228ee0c03b6065fb168efb7178d92b93dec1452",
+    "snapshot_status": "COMMIT_AND_SHA256_BYTE_VERIFIED",
+    "license": "SEE_UPSTREAM_REPOSITORY"
+  },
+  "phfnet_functions": {
+    "repo": "ShirlySmile/PHFNet",
+    "commit": "31807199a01af531c4f84ffcbdc101082a09a0fa",
+    "path": "models/module/function.py",
+    "url": "https://raw.githubusercontent.com/ShirlySmile/PHFNet/31807199a01af531c4f84ffcbdc101082a09a0fa/models/module/function.py",
+    "sha256": "74d53a322ea2f7552bab9e775f7a225598bf14292936e3224ecd09be05f626d0",
+    "snapshot_status": "COMMIT_AND_SHA256_BYTE_VERIFIED",
+    "license": "SEE_UPSTREAM_REPOSITORY"
+  }
+}

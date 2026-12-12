@@ -1,0 +1,99 @@
+dataset: POTSDAM_AAMANTE_RGB_NDSM
+method: esanet_se_r18_fpn64
+classes: 6
+opt_channels: 3
+sar_channels: 1
+init_seed: 100
+seed: 100
+epochs: 100
+workers: 2
+amp: true
+lr: 0.0001
+weight_decay: 0.01
+grad_clip: 1.0
+train_crop: 256
+strict_scene: true
+manifests:
+  train: /root/projects/rsfusion-benchmark/manifests/potsdam_aamante/train.csv
+  val: /root/projects/rsfusion-benchmark/manifests/potsdam_aamante/val.csv
+  test: /root/projects/rsfusion-benchmark/manifests/potsdam_aamante/test.csv
+label_map:
+  0: 0
+  1: 1
+  2: 2
+  3: 3
+  4: 4
+  5: 5
+  255: 255
+normalization:
+  opt:
+    scale: 255.0
+    mean:
+    - 0.3600049708291396
+    - 0.33353954035673444
+    - 0.33667565271196664
+    std:
+    - 0.13746690029847924
+    - 0.14277957690151336
+    - 0.14071294311696114
+  sar:
+    scale: 255.0
+    mean:
+    - 0.1838982778523105
+    std:
+    - 0.2183042192265144
+class_names:
+- impervious_surface
+- building
+- low_vegetation
+- tree
+- car
+- clutter_background
+protocol: POTSDAM_AAMANTE_SCENE_HOLDOUT_V1
+data_fingerprint_manifest: /root/projects/rsfusion-benchmark/reports/potsdam_preparation/data_fingerprints.json
+data_fingerprint_sha256: 0a61d3bd08d02d581b4239e3321a032eef1ff4bfaff1bfca521fcca24e54a13c
+persistent_workers: false
+prefetch_factor: 2
+resumable: true
+backbone: resnet18
+purpose: benchmark
+task: segmentation
+label_scope: all_valid_pixels
+backbone_checkpoint:
+  path: /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+  sha256: f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec
+training_group: full
+loss_group: main_ce_plus_fusion_innovation
+microbatch: 16
+accumulation_steps: 1
+effective_batch_size: 16
+recipe_status: WHU_RECIPE_TRANSFER_POTSDAM_PILOT_NOT_RUN
+amp_init_scale: 1024.0
+mechanism:
+  image_size: 256
+protocol_version: INNOVATION_R18_FPN64_HOSTWIDTH_CSE_V2
+fusion_interface_widths:
+- 64
+- 128
+- 256
+- 512
+optimizer: AdamW
+scheduler: poly0.9_per_successful_update
+pretrained_resource_group: ImageNet1K_ResNet18_only_fusion_and_heads_scratch_explicit
+extra_external_encoder: false
+metric_scope: six_classes_all_nonignored_pixels
+split_sha256:
+  train: b84329e33e8c6c2b6265ddb162f38eb2976dc1a640d32fd5688d006f838ec9d5
+  val: f9f2870a2d15ef0315974269eab2d6e05cdb980e197def316ff3cb4aa5c25a41
+  test: e50ca6835d6dae1d02ace56e597766325aa6fb90cb58674d03c8484a82e9e704
+head: fpn64
+adaptation_status: FUSION_INNOVATION_GRAPH_WITH_EXPLICIT_R18_FPN64_INTERFACES
+train_tail_policy: drop_last
+eval_batch_size: 1
+eval_mode: tiled_nonoverlap
+eval_tile_size: 256
+experiment_cohort: POTSDAM_AAMANTE_INNOVATION_BATCH16_V1
+dataset_repository: aamante/potsdam
+dataset_revision: 8fb691e1390c6df407b2e5e5db0351cfb6b808f6
+auxiliary_modality: LAStools_nDSM_8bit_decimeters_clipped25.5m_JPEG_product
+preparation_report: /root/projects/rsfusion-benchmark/reports/potsdam_preparation/READY.json

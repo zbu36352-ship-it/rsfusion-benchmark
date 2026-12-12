@@ -1,0 +1,64 @@
+dataset: PIE-RGB-SAR
+method: esanet_se
+classes: 6
+opt_channels: 3
+sar_channels: 1
+pretrained: true
+init_seed: 2028
+seed: 2028
+fusion_stages:
+- 2
+feedback: false
+epochs: 100
+batch_size: 16
+workers: 2
+amp: true
+lr: 0.0001
+weight_decay: 0.01
+grad_clip: 1.0
+freeze_encoder_bn: false
+train_crop: 256
+strict_scene: true
+manifests:
+  train: /root/projects/rsfusion-benchmark/manifests/pie_regions/train.csv
+  val: /root/projects/rsfusion-benchmark/manifests/pie_regions/val.csv
+  test: /root/projects/rsfusion-benchmark/manifests/pie_regions/test.csv
+label_map:
+  0: 0
+  1: 1
+  2: 2
+  3: 3
+  4: 4
+  5: 5
+normalization:
+  opt:
+    scale: 255.0
+    mean:
+    - 0.32203038631951275
+    - 0.35128064704616496
+    - 0.28054579510272487
+    std:
+    - 0.2183783024258463
+    - 0.19328006526508348
+    - 0.18876153595478826
+  sar:
+    scale: 255.0
+    mean:
+    - 0.3977171945832005
+    std:
+    - 0.22232484807131936
+class_names:
+- backbroad
+- city
+- road
+- water
+- forest
+- farmland
+protocol: PIE_FILENAME_REGION_HOLDOUT_V1
+data_fingerprint_manifest: /root/projects/rsfusion-benchmark/reports/pie_preparation/data_fingerprints.json
+data_fingerprint_sha256: d805b28cce38fcbb6a26c15ab7fed2aee3ae6e89805fc3f1c60203a1e84395a0
+persistent_workers: false
+prefetch_factor: 2
+amp_init_scale: 1024.0
+tuning_status: BUDGET_SENSITIVITY_100_EPOCHS_COMMON_RECIPE
+resumable: true

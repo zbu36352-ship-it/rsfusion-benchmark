@@ -1,0 +1,28 @@
+{
+  "method": "msfmamba",
+  "purpose": "graph_check",
+  "task": "patch_classification",
+  "input_shapes": [
+    [
+      2,
+      1,
+      30,
+      11,
+      11
+    ],
+    [
+      2,
+      4,
+      11,
+      11
+    ]
+  ],
+  "model": {
+    "graph_only": true,
+    "task": "patch_classification",
+    "native_kwargs": {
+      "dataset": "Berlin"
+    }
+  },
+  "notes": "Synthetic random structural check only; never use as a benchmark or paper-score result."
+}

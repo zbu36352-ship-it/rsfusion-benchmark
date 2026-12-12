@@ -1,0 +1,31 @@
+{
+  "method": "m2_dino",
+  "purpose": "graph_check",
+  "task": "segmentation",
+  "input_shapes": [
+    [
+      2,
+      3,
+      64,
+      64
+    ],
+    [
+      2,
+      1,
+      64,
+      64
+    ]
+  ],
+  "model": {
+    "graph_only": true,
+    "task": "segmentation",
+    "native_kwargs": {
+      "num_classes": 7,
+      "in_chans": 3,
+      "aux_chans": 1,
+      "variant": "full",
+      "peft_mode": "m2dino"
+    }
+  },
+  "notes": "Synthetic random structural check only; never use as a benchmark or paper-score result."
+}

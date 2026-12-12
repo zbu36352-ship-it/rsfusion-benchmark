@@ -1,0 +1,29 @@
+dataset: PIE-RGB-SAR
+method: concat
+classes: 6
+opt_channels: 3
+sar_channels: 1
+pretrained: true
+init_seed: 2026
+seed: 2026
+fusion_stages: [2]
+feedback: false
+epochs: 50
+batch_size: 2
+workers: 2
+amp: true
+lr: 0.0001
+weight_decay: 0.01
+grad_clip: 1.0
+freeze_encoder_bn: false
+train_crop: 256
+strict_scene: true
+manifests:
+  train: manifests/pie_train.csv
+  val: manifests/pie_val.csv
+  test: manifests/pie_test.csv
+# Fill with actual raw-label -> class mapping after inspecting the downloaded version.
+label_map: null
+normalization:
+  opt: {scale: null, mean: [0.5, 0.5, 0.5], std: [0.5, 0.5, 0.5]}
+  sar: {scale: null, mean: [0.5], std: [0.5]}

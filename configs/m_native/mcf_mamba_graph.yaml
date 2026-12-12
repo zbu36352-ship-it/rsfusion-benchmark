@@ -1,0 +1,39 @@
+{
+  "method": "mcf_mamba",
+  "purpose": "graph_check",
+  "task": "segmentation",
+  "input_shapes": [
+    [
+      1,
+      3,
+      256,
+      256
+    ],
+    [
+      1,
+      1,
+      256,
+      256
+    ]
+  ],
+  "model": {
+    "graph_only": true,
+    "task": "segmentation",
+    "native_kwargs": {
+      "num_channels": {
+        "m1": 3,
+        "m2": 1
+      },
+      "num_classes": 7,
+      "img_size": [
+        256,
+        256
+      ],
+      "backbone_name": "VssmTiny",
+      "fusion": "FusionMCMF",
+      "decoder_name": "UDecoderVM",
+      "pretrained": false
+    }
+  },
+  "notes": "Synthetic random structural check only; never use as a benchmark or paper-score result."
+}

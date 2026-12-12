@@ -1,0 +1,14 @@
+{
+  "asd": {
+    "repository": "Margin1996/ASD",
+    "commit": "0466541ec7bc2993859cbc58b28432c6123e1290",
+    "doi": "10.1016/j.isprsjprs.2023.04.008",
+    "files": {
+      "sacm.py": "d26fb9c7737db78c16a69fe2c38eb15813ed7d113d2edb1e4390a83fe7e36319",
+      "sdm.py": "3806c03fe2e2fa6baca24ad864a056f32b2c8244125caa45951753e680cf714f",
+      "README.md": "1b4ae2040b3a75513439db440b4d5a093e943bedb0dbf1f5f34ff2b01b536cca",
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "network.png": "8603e844a7a612f940b84624a34d023cf5f89f200b83d5a6e32116cf8df8ac58"
+    }
+  }
+}

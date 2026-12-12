@@ -1,0 +1,105 @@
+dataset: POTSDAM_AAMANTE_RGB_NIR
+method: fmtunet_r18_fpn64
+classes: 6
+opt_channels: 3
+sar_channels: 1
+init_seed: 100
+seed: 100
+epochs: 100
+workers: 2
+amp: true
+lr: 0.0001
+weight_decay: 0.01
+grad_clip: 1.0
+train_crop: 256
+strict_scene: true
+manifests:
+  train: /root/projects/rsfusion-benchmark/manifests/potsdam_rgb_nir/train.csv
+  val: /root/projects/rsfusion-benchmark/manifests/potsdam_rgb_nir/val.csv
+  test: /root/projects/rsfusion-benchmark/manifests/potsdam_rgb_nir/test.csv
+label_map:
+  0: 0
+  1: 1
+  2: 2
+  3: 3
+  4: 4
+  5: 5
+  255: 255
+normalization:
+  opt:
+    scale: 255.0
+    mean:
+    - 0.3600049708291396
+    - 0.33353954035673444
+    - 0.33667565271196664
+    std:
+    - 0.13746690029847924
+    - 0.14277957690151336
+    - 0.14071294311696114
+  sar:
+    scale: 255.0
+    mean:
+    - 0.379794883149868
+    std:
+    - 0.14421372799746154
+class_names:
+- impervious_surface
+- building
+- low_vegetation
+- tree
+- car
+- clutter_background
+protocol: POTSDAM_AAMANTE_SCENE_HOLDOUT_V1
+data_fingerprint_manifest: /root/projects/rsfusion-benchmark/reports/potsdam_rgb_nir_preparation/data_fingerprints.json
+data_fingerprint_sha256: 9fb8d7ddbe797b60b0323ea82a6226e2e8b75b05cd359e3773564a6b51e549c6
+persistent_workers: false
+prefetch_factor: 2
+resumable: true
+backbone: resnet18
+purpose: benchmark
+task: segmentation
+label_scope: all_valid_pixels
+backbone_checkpoint:
+  path: /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+  sha256: f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec
+training_group: full
+loss_group: main_ce_plus_fusion_innovation
+microbatch: 16
+accumulation_steps: 1
+effective_batch_size: 16
+recipe_status: USER_WAIVED_PILOT
+amp_init_scale: 1024.0
+mechanism:
+  image_size: 256
+protocol_version: INNOVATION_R18_FPN64_HOSTWIDTH_CSE_V2
+fusion_interface_widths:
+- 64
+- 128
+- 256
+- 512
+optimizer: AdamW
+scheduler: poly0.9_per_successful_update
+pretrained_resource_group: ImageNet1K_ResNet18_only_fusion_and_heads_scratch_explicit
+extra_external_encoder: false
+metric_scope: six_classes_all_nonignored_pixels
+split_sha256:
+  train: 2e5b649fdd7f7467a6a9ac5d6bf15c2a5054366c2603421b82a013fdd65175a4
+  val: 29cae0ae57b6fe5bdde7a7bd0d9820c010f141b50232f5d1c5d3332da415546b
+  test: 1105e42584d4f2cb021c14593b79d61952e3dc8ff9f15c374dcf6552c42a8b97
+head: fpn64
+adaptation_status: SOURCE_PINNED_MAMBA_TRANSFER_EXPLICIT_LIMITS
+train_tail_policy: drop_last
+eval_batch_size: 1
+eval_mode: tiled_nonoverlap
+eval_tile_size: 256
+experiment_cohort: POTSDAM_RGB_NIR_31_SEED100_BATCH16_V1
+dataset_repository: aamante/potsdam
+dataset_revision: 8fb691e1390c6df407b2e5e5db0351cfb6b808f6
+auxiliary_modality: NIR_source_channel3_uint8
+preparation_report: /root/projects/rsfusion-benchmark/reports/potsdam_rgb_nir_preparation/READY.json
+fusion_variant: AUTHOR_SMF4_GMM12_MCAB3_V1
+pilot_waiver:
+  authorization: explicit_user_request
+  scope: POTSDAM_RGB_NIR_31_SEED100_BATCH16_V1
+  reason: User requested all31 seed100 full100 actualB16, skip pilot, queue after
+    current experiments.

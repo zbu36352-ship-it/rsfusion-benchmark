@@ -1,0 +1,361 @@
+{
+  "repository": "https://github.com/fy-sun/FDMF-Net",
+  "commit": "15c5aa2898d6b8636aedd8dc997f446c47030f12",
+  "tree": [
+    {
+      "path": ".idea",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2063cc89641435a54aa385c33561b8de0fa13b11",
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/trees/2063cc89641435a54aa385c33561b8de0fa13b11"
+    },
+    {
+      "path": ".idea/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35410cacdc5e87f985c93a96520f5e11a5c822e4",
+      "size": 182,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/35410cacdc5e87f985c93a96520f5e11a5c822e4"
+    },
+    {
+      "path": ".idea/FDMF-Net.iml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a2e2c60cc04d64b895f9f8516888fcd281adcad",
+      "size": 472,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/5a2e2c60cc04d64b895f9f8516888fcd281adcad"
+    },
+    {
+      "path": ".idea/deployment.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "421fa29fff0255d4c0050589b0ba2ad1cfedc9ec",
+      "size": 638,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/421fa29fff0255d4c0050589b0ba2ad1cfedc9ec"
+    },
+    {
+      "path": ".idea/inspectionProfiles",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e69034c3072be9f3cbbd51d879ffa003820bb283",
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/trees/e69034c3072be9f3cbbd51d879ffa003820bb283"
+    },
+    {
+      "path": ".idea/inspectionProfiles/Project_Default.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3087598f6950b60dd9c2a2c65af49aaf214ce1f",
+      "size": 5811,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/c3087598f6950b60dd9c2a2c65af49aaf214ce1f"
+    },
+    {
+      "path": ".idea/inspectionProfiles/profiles_settings.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "105ce2da2d6447d11dfe32bfb846c3d5b199fc99",
+      "size": 174,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/105ce2da2d6447d11dfe32bfb846c3d5b199fc99"
+    },
+    {
+      "path": ".idea/misc.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2460c1f1765f729e6805349a5f44cdf4c2d6a340",
+      "size": 268,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/2460c1f1765f729e6805349a5f44cdf4c2d6a340"
+    },
+    {
+      "path": ".idea/modules.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78eac82e24d89f8bf9b687d1c7e5fd345d3daa25",
+      "size": 268,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/78eac82e24d89f8bf9b687d1c7e5fd345d3daa25"
+    },
+    {
+      "path": ".idea/vcs.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94a25f7f4cb416c083d265558da75d457237d671",
+      "size": 180,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/94a25f7f4cb416c083d265558da75d457237d671"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61ffcf22ab5243da460775210ac3fb0b1ae389c7",
+      "size": 5994,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/61ffcf22ab5243da460775210ac3fb0b1ae389c7"
+    },
+    {
+      "path": "config.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0e08e20258481a8578505f16526ab23f70fa963",
+      "size": 4489,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/d0e08e20258481a8578505f16526ab23f70fa963"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "89e10ac0f9c8ce3a9f86eee788d1475e31af1202",
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/trees/89e10ac0f9c8ce3a9f86eee788d1475e31af1202"
+    },
+    {
+      "path": "data/prepared.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfcee5340b2110505d83f13cef403e1f75fc9ae6",
+      "size": 3372,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/dfcee5340b2110505d83f13cef403e1f75fc9ae6"
+    },
+    {
+      "path": "figs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d11c7c76271d3027eea25c1ec822e0e5cde1a70a",
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/trees/d11c7c76271d3027eea25c1ec822e0e5cde1a70a"
+    },
+    {
+      "path": "figs/framework.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8700b7ab2b924e6a5389dc0a3ba5f10ebcf8ab0b",
+      "size": 1958228,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/8700b7ab2b924e6a5389dc0a3ba5f10ebcf8ab0b"
+    },
+    {
+      "path": "figs/visual.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87da68868e347148bc55505c7afb4ad73780fd98",
+      "size": 11160633,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/87da68868e347148bc55505c7afb4ad73780fd98"
+    },
+    {
+      "path": "main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc2a433a7cf61450cafc1da8d65036b4dca243ad",
+      "size": 10701,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/dc2a433a7cf61450cafc1da8d65036b4dca243ad"
+    },
+    {
+      "path": "models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4dde214e032b60b69f42df6dfb0a58f158c55d4e",
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/trees/4dde214e032b60b69f42df6dfb0a58f158c55d4e"
+    },
+    {
+      "path": "models/Seg_head.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9761b9a1d9ace385aa4a9dc0e912826a3e6a33dd",
+      "size": 2647,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/9761b9a1d9ace385aa4a9dc0e912826a3e6a33dd"
+    },
+    {
+      "path": "models/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "models/__pycache__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e4cd195c7c084743e7342dd6aee1ab49d43c8137",
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/trees/e4cd195c7c084743e7342dd6aee1ab49d43c8137"
+    },
+    {
+      "path": "models/__pycache__/Seg_head.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a86169f4e7e2c77aaac2decd541ca3dac41c9669",
+      "size": 2618,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/a86169f4e7e2c77aaac2decd541ca3dac41c9669"
+    },
+    {
+      "path": "models/__pycache__/__init__.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbc5ca3b19e1381bac41648367b5ad65ecf62d99",
+      "size": 189,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/fbc5ca3b19e1381bac41648367b5ad65ecf62d99"
+    },
+    {
+      "path": "models/__pycache__/attention.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29775a85e3c1dbda8a2d1782c1e8cc580240e3d3",
+      "size": 9067,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/29775a85e3c1dbda8a2d1782c1e8cc580240e3d3"
+    },
+    {
+      "path": "models/__pycache__/club.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc9ac350ad31dbb9105be022ed3168f247415ea7",
+      "size": 5093,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/cc9ac350ad31dbb9105be022ed3168f247415ea7"
+    },
+    {
+      "path": "models/__pycache__/encoder_agg.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f242b949b935fb7177fecd0dd759836194b67f9",
+      "size": 21855,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/5f242b949b935fb7177fecd0dd759836194b67f9"
+    },
+    {
+      "path": "models/__pycache__/frequency_modules.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0e6d18b6b851779663afde0082617a4ea0d7fa4",
+      "size": 16076,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/e0e6d18b6b851779663afde0082617a4ea0d7fa4"
+    },
+    {
+      "path": "models/__pycache__/mine.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d382ffc370302ecbf9ec7e91d5fc8860de76274c",
+      "size": 1754,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/d382ffc370302ecbf9ec7e91d5fc8860de76274c"
+    },
+    {
+      "path": "models/__pycache__/model.cpython-39.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89a8ee498f52a9305606b9003b23f7c77a26113c",
+      "size": 4000,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/89a8ee498f52a9305606b9003b23f7c77a26113c"
+    },
+    {
+      "path": "models/attention.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "797ade6e0c5e71a62adb795967997d1b3d89bbeb",
+      "size": 10949,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/797ade6e0c5e71a62adb795967997d1b3d89bbeb"
+    },
+    {
+      "path": "models/club.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e049348343bb648223f6bf2ef8be06f8a021c54a",
+      "size": 1765,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/e049348343bb648223f6bf2ef8be06f8a021c54a"
+    },
+    {
+      "path": "models/encoder_agg.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27f8349d513978fcbae6c8296ca54661047e4fb2",
+      "size": 30020,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/27f8349d513978fcbae6c8296ca54661047e4fb2"
+    },
+    {
+      "path": "models/frequency_modules.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cd06e81dc826c3649a6cf6f5a1f8139e9d3ad13",
+      "size": 4504,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/3cd06e81dc826c3649a6cf6f5a1f8139e9d3ad13"
+    },
+    {
+      "path": "models/mine.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aaa75bdbcc9db0dfcdaf1e4edd353e7c7821da4c",
+      "size": 1419,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/aaa75bdbcc9db0dfcdaf1e4edd353e7c7821da4c"
+    },
+    {
+      "path": "models/model.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c4c56768b0edba59ff33324eb86bafcccaa0e16",
+      "size": 4787,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/4c4c56768b0edba59ff33324eb86bafcccaa0e16"
+    },
+    {
+      "path": "requirements.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "550f803765e33b6df9799a2c112d1b719de5d799",
+      "size": 9774,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/550f803765e33b6df9799a2c112d1b719de5d799"
+    },
+    {
+      "path": "train.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "680cdcb11d11db62464317578ea3b53638017373",
+      "size": 11046,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/680cdcb11d11db62464317578ea3b53638017373"
+    },
+    {
+      "path": "train_Potsdam.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a35eec088d096a76326c075b331b6f9d5e229d73",
+      "size": 363,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/a35eec088d096a76326c075b331b6f9d5e229d73"
+    },
+    {
+      "path": "train_Vaihingen.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3da955118b0b702fcce1a5559d08cb7cdfbd0178",
+      "size": 365,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/3da955118b0b702fcce1a5559d08cb7cdfbd0178"
+    },
+    {
+      "path": "train_WHU.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9af975165a683461cbec034418686bbbeb51bd15",
+      "size": 360,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/9af975165a683461cbec034418686bbbeb51bd15"
+    },
+    {
+      "path": "train_YESeg.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3fe669220041534c42b85d7c10eedde777685d5",
+      "size": 361,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/f3fe669220041534c42b85d7c10eedde777685d5"
+    },
+    {
+      "path": "utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08f62f75b65bcb70cf034c5f5016158d342f7294",
+      "size": 14277,
+      "url": "https://api.github.com/repos/fy-sun/FDMF-Net/git/blobs/08f62f75b65bcb70cf034c5f5016158d342f7294"
+    }
+  ],
+  "files": {
+    "README.md": "b6d32eeac03a9020024e0098cbd1663a7f5f83a3ef936219b85dcda0aded6f02",
+    "config.yaml": "107704085f43982eb8e9ab78843750560bdd239a9d051e0f00c5e221ff66e167",
+    "data/prepared.py": "c26e54b655aaf4a9f16f9361b38e7ab589e96c1f9a9cb08ac6f42ef7ddfe9ee2",
+    "main.py": "b01aeb319018a57fe90fb4280407c65e721971722905c9c14ca9ac95abec7765",
+    "models/Seg_head.py": "a68f4d3399f741df3991721fc5acee1c99c6336cf23a7b9fa8238ce7080eae23",
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/attention.py": "3849c46db8d37c1607a5569fa6358e1d7d0c261b32e5de1eb43806f298b102ad",
+    "models/club.py": "abce6d764bbdfd20d749b554943b8d28a596f321163b18389914eb446dda50c1",
+    "models/encoder_agg.py": "244751124333bbeaaff1266dd133cbc58a54848a292aa8f55676a70f646f5402",
+    "models/frequency_modules.py": "6f1914b3b8bb07e30b266b46dda76f499600c9ac396bc79243abbfd92c12fd64",
+    "models/mine.py": "8a624f87eb018e1ff6ea6e607be43f3cab72613a7830113889119f5fc54dbb32",
+    "models/model.py": "edb8f7b40d72522ea2665aadf5780583e0bf8048a5e83875859fded0bb968ec7",
+    "requirements.yml": "725670091b69323e5ab8708ece4fd5be96ac3f92abcfd024bc7b38cd542f9264",
+    "train.py": "95e4f82b119d9d3ad4cf40eb52c90d73873cc3bae43eda89d08edeae8229627a",
+    "utils.py": "dca41d2a207d0ab27c581221e9354eb9b21c50611ea9693c462acaaf88d4048d"
+  }
+}

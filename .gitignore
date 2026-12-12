@@ -1,0 +1,41 @@
+# ---- Python virtual environment ----
+.venv/
+venv/
+env/
+
+# ---- Python / test caches ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---- Rebuildable compiled dependency cache (selective_scan .so/.o/ninja) ----
+.mechanism_deps/
+
+# ---- Training / evaluation outputs and artifacts (do not publish results) ----
+runs/
+work/
+reports/
+artifacts/
+
+# ---- Data manifests and fingerprints (data-side; keep local) ----
+manifests/
+
+# ---- Model weights / logs / archives ----
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.log
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# ---- Editor / OS noise ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

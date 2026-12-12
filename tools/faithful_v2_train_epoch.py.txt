@@ -1,0 +1,46 @@
+def train_epoch(cfg,model,loader,optimizer,scheduler=None,scaler=None):
+    """Accumulate each supervised scale with its own valid-label denominator.
+
+    This preserves weighted CE and coarse side supervision under partial windows;
+    PAD's unsupervised mean penalty is sample-weighted and added exactly once.
+    """
+    model.train();device=next(model.parameters()).device
+    iterator=iter(loader);accumulation=int(cfg.get('accumulation_steps',8))
+    steps=skipped=samples=0;totals={};counts={}
+    while True:
+        window=list(itertools.islice(iterator,accumulation))
+        if not window:break
+        denominator={}
+        for _,_,t,_ in window:
+            for name,value in model.objective_denominators(t).items():denominator[name]=denominator.get(name,0)+value
+        optimizer.zero_grad(set_to_none=True)
+        for a,b,target,_ in window:
+            a,b,target=a.to(device),b.to(device),target.to(device)
+            with torch.autocast(device.type,enabled=bool(cfg.get('amp',False)) and device.type=='cuda'):
+                logits=model(a,b);_validate_prediction(cfg,logits,target)
+                parts=model.loss_components(logits,target)
+                loss=sum(value/max(denominator[name],1)*weight for name,(value,_,weight) in parts.items())
+            if not torch.isfinite(loss):raise FloatingPointError('Nonfinite complete source objective')
+            if scaler is None:loss.backward()
+            else:scaler.scale(loss).backward()
+            for name,(value,count,weight) in parts.items():
+                totals[name]=totals.get(name,0)+float(value.detach())*weight;counts[name]=counts.get(name,0)+count
+            samples+=len(target)
+        if scaler is not None:scaler.unscale_(optimizer)
+        if cfg.get('grad_clip',1.) is not None:torch.nn.utils.clip_grad_norm_(model.parameters(),float(cfg.get('grad_clip',1.)))
+        finite=all(p.grad is None or torch.isfinite(p.grad).all().item() for p in model.parameters())
+        if scaler is None:
+            if not finite:raise FloatingPointError('Nonfinite complete fusion gradients')
+            optimizer.step();did_step=True
+        else:
+            previous=scaler.get_scale();scaler.step(optimizer);scaler.update();did_step=scaler.get_scale()>=previous
+        if did_step:
+            steps+=1
+            if scheduler is not None:scheduler.step()
+        else:skipped+=1
+    if not samples:raise ValueError('No training samples')
+    means={name:totals[name]/max(counts[name],1) for name in totals}
+    return {'CE':means.get('main',0.),'extra_objective':sum(v for k,v in means.items() if k!='main'),
+            'objective_components':means,'samples':samples,'valid_labels':counts.get('main',0),
+            'optimizer_steps':steps,'amp_skipped_updates':skipped,
+            'accumulation_policy':'each objective normalized by its own valid-label/weight denominator; amplitude by samples; actual partial window'}

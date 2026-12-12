@@ -1,0 +1,18 @@
+# Structural graph check only. Not a training or benchmark recipe.
+method: cmx
+purpose: graph_check
+task: segmentation
+seed: 2026
+input_shapes:
+  - [2, 3, 64, 64]
+  - [2, 3, 64, 64]
+model:
+  variant: "native"
+  backbone: "mit_b2"
+  decoder: "MLPDecoder"
+  decoder_embed_dim: 512
+  bn_eps: 0.001
+  bn_momentum: 0.1
+  classes: 6
+  pretrained: false
+  sar_adapter: "none"

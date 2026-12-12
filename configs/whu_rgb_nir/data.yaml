@@ -1,0 +1,27 @@
+manifests:
+  train: /root/projects/rsfusion-benchmark/manifests/whu_rgb_nir/train.csv
+  val: /root/projects/rsfusion-benchmark/manifests/whu_rgb_nir/val.csv
+  test: /root/projects/rsfusion-benchmark/manifests/whu_rgb_nir/test.csv
+split_sha256:
+  train: 8eb0715b2d261143541d568e3121469482b973095fb1ed2fb6934a1e9b6de4c6
+  val: 0f8c0f67551e3df33d31c25ef43e29226488f9a38aafff9b6ef66f53c3f95fb4
+  test: f1c9034330fe24ca014a13d9a23c2c006e2306580ed962b43e67d0c0b126a024
+data_fingerprint_manifest: /root/projects/rsfusion-benchmark/reports/whu_rgb_nir_preparation/data_fingerprints.json
+data_fingerprint_sha256: fc6197c667c52b1c0b5ac951a7449fe060b6ac0125709a1be28405d5d3f4d817
+normalization:
+  opt:
+    scale: 255.0
+    mean:
+    - 0.31837332126820683
+    - 0.3887412426252083
+    - 0.4197164467470276
+    std:
+    - 0.11433942358885693
+    - 0.10430789880121359
+    - 0.09600185451381509
+  sar:
+    scale: 255.0
+    mean:
+    - 0.39635147032951445
+    std:
+    - 0.1297146301465237

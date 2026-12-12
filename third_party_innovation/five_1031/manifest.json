@@ -1,0 +1,31 @@
+{
+  "ddhrnet": {
+    "commit": "9105aa6c8a78b296bf6d27f24901f3d5970d92c7",
+    "repository": "XD-MG/DDHRNet",
+    "files": {
+      "historical/models/modeling/ddhrnet.py": "12722fa658d4060b9a024087224eb7e7d07fcc73289a6411ef0332f4bed587aa",
+      "README.md": "31c6c31397d40cd0940e0072ce12216ddc2e55ae926ee65868957b4325266ab2"
+    }
+  },
+  "catnet": {
+    "commit": "62a77cc1597900d5b235fe81581585e6278edf84",
+    "repository": "ROC-Star/CATNet",
+    "files": {
+      "models/CatNet.py": "57df99c9ede85753a991f60b89704857a916e8255ca480ac030ec887be1d6eeb",
+      "CatNet_train.py": "fd67cae825470a4c1638615ded1cb8504ba752411c4910fc52fc787baf67f8c0",
+      "gen_edge.py": "6b45a8da0629ef4e4a8ea035c30e863c65d4875a422af385c2f79c081fbc6687",
+      "README.md": "ebb8229f77ff0292b9f348f2920629377d3a88cbc8b032447c86443e2e8f74ca",
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  },
+  "dcifnet": {
+    "commit": "69265ea436afcf8c80069dc9c79e8ab14f5f11e0",
+    "repository": "XD-MG/DCIFNet",
+    "files": {
+      "paddleseg/models/utils/fusion_utils.py": "9628a5175b84b6d87f0479ad87e4d9ab5549a2948efe238210e91e1c549c3312",
+      "paddleseg/models/backbones/dual_segformerv2.py": "dba1f144bdf12fb14dd8c45a24f542dbd1c7eba9cf70e4f86b061f3cfdff6053",
+      "train_dual_seg_whu.py": "22da63af68f3431cf4ab67f6b41bf0b886371f77c6014b5e796c8525bbbc2be9",
+      "README.md": "1825aaaaaab7c4bae9c4ef3d597aee7e7b74a2f6983cd0238324ad3411738bb1"
+    }
+  }
+}
